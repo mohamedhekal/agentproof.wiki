@@ -10,6 +10,12 @@
 
 > كل الناس بتبني agents، لكن قليل اللي يقدر يقول هل الـ agent هيتصرف في المرة الخمسين زي الأولى لما الشبكة والـ tools والمدخلات تبوّظ. AgentProof بيجاوب بأرقام تتكرر.
 
+## شوف الشرح في 3 دقايق
+
+[![شرح AgentProof (عربي، 3 دقايق)](https://raw.githubusercontent.com/mohamedhekal/agentproof/main/docs/video/thumb-ar.jpg)](https://github.com/mohamedhekal/agentproof/releases/download/v0.1.0/AgentProof-AR-final.mp4)
+
+الفكرة كلها والهدف منها في تلات دقايق: [الفيديو بالعربي](https://github.com/mohamedhekal/agentproof/releases/download/v0.1.0/AgentProof-AR-final.mp4) ([الترجمة](https://github.com/mohamedhekal/agentproof/releases/download/v0.1.0/AgentProof-AR.srt)) | [English video](https://github.com/mohamedhekal/agentproof/releases/download/v0.1.0/AgentProof-EN-final.mp4). كل رقم فيه طالع من الريبو ومتكرر بأمر واحد.
+
 ## جرّبه دلوقتي
 
 **[الديمو اللايف](https://mohamedhekal.github.io/agentproof/)**: بيشتغل في متصفحك (من غير تثبيت ولا سيرفر ولا API key). حرّك سلايدر الـ chaos، وقارن agent ساذج بآخر محصّن، وافتح تشغيلة فاشلة وأعدها، وأعد تشغيلة Claude متسجّلة. *ده ديمو لتوضيح الفكرة: agents مكتوبة على متجر محاكى، مش benchmark لأي موديل.*

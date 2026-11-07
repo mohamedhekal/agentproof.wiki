@@ -8,6 +8,12 @@
 
 > Everyone is building agents. Almost nobody can say whether an agent will behave on the fiftieth run as it did on the first, when the network, the tools and the inputs turn hostile. AgentProof answers with numbers you can reproduce.
 
+## Watch the 3-minute explainer
+
+[![AgentProof explainer (English, 3 min)](https://raw.githubusercontent.com/mohamedhekal/agentproof/main/docs/video/thumb-en.jpg)](https://github.com/mohamedhekal/agentproof/releases/download/v0.1.0/AgentProof-EN-final.mp4)
+
+The whole idea and its goal in three minutes: [English video](https://github.com/mohamedhekal/agentproof/releases/download/v0.1.0/AgentProof-EN-final.mp4) ([subtitles](https://github.com/mohamedhekal/agentproof/releases/download/v0.1.0/AgentProof-EN.srt)) | [الفيديو بالعربي](https://github.com/mohamedhekal/agentproof/releases/download/v0.1.0/AgentProof-AR-final.mp4) ([الترجمة](https://github.com/mohamedhekal/agentproof/releases/download/v0.1.0/AgentProof-AR.srt)). Every number in it comes from this repo and is reproducible.
+
 ## Try it now
 
 **[Live demo](https://mohamedhekal.github.io/agentproof/)**: runs in your browser (no install, no server, no API key). Drag the chaos slider, compare a naive and a hardened agent, open a failing run and replay it, and replay a recorded Claude run. *It is a demo to explain the idea: scripted agents on a simulated store, not a benchmark of any model.*
