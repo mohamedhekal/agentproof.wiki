@@ -8,10 +8,15 @@
 
 > Everyone is building agents. Almost nobody can say whether an agent will behave on the fiftieth run as it did on the first, when the network, the tools and the inputs turn hostile. AgentProof answers with numbers you can reproduce.
 
+## Try it now
+
+**[Live demo](https://mohamedhekal.github.io/agentproof/)**: runs in your browser (no install, no server, no API key). Drag the chaos slider, compare a naive and a hardened agent, open a failing run and replay it, and replay a recorded Claude run. *It is a demo to explain the idea: scripted agents on a simulated store, not a benchmark of any model.*
+
 ## Start here
 
 | I want to... | Read |
 |---|---|
+| try it without installing anything | [Live demo](https://mohamedhekal.github.io/agentproof/) |
 | understand how it fits together | [Architecture](Architecture) |
 | see what is being broken, and why those faults | [Chaos Engine](Chaos-Engine) |
 | understand pass / safe fail / unsafe and pass^k | [Grading Model](Grading-Model) |
